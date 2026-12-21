@@ -5,7 +5,7 @@ PlayerSettings:
   m_ObjectHideFlags: 0
   m_BuildProfilePlayerSettings: {fileID: 0}
   serializedVersion: 32
-  productGUID: a80a2407c43515a44878d12b2265c976
+  productGUID: 42290377cdfe4424881dfed5ba7b25b9
   AndroidProfiler: 0
   AndroidFilterTouchesWhenObscured: 0
   AndroidEnableSustainedPerformanceMode: 0
@@ -91,6 +91,8 @@ PlayerSettings:
   androidDefaultWindowHeight: 1080
   androidMinimumWindowWidth: 400
   androidMinimumWindowHeight: 300
+  iosMinimumWindowWidth: 0
+  iosMinimumWindowHeight: 0
   androidFullscreenMode: 1
   androidAutoRotationBehavior: 1
   androidPredictiveBackSupport: 1
@@ -980,10 +982,10 @@ PlayerSettings:
   activeInputHandler: 1
   windowsGamepadBackendHint: 0
   enableDirectStorage: 0
-  cloudProjectId: 1adcf2c9-3a60-43fd-b087-f128ccedb86f
+  cloudProjectId: 787a0e17-d85e-4725-8dbb-4186e475212e
   framebufferDepthMemorylessMode: 0
   qualitySettingsNames: []
-  projectName: HeyWhatAreYouCookingNow
+  projectName: HeyWhatAreYouCookingNow 2026-12-21_07-54-10
   organizationId: otsukakentaro
   cloudEnabled: 0
   legacyClampBlendShapeWeights: 0
